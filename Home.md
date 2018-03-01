@@ -23,5 +23,5 @@
 ○ Разработка графического интерфейса пользователя
 
 #  Иерархия интерфейса
-<img src="http://www.picshare.ru/view/8460805/">
+<img src="https://image.ibb.co/i0n2kx/image.png">
 <img src="https://ibb.co/fYBjyH">
