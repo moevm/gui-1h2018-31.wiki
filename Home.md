@@ -24,4 +24,3 @@
 
 #  Иерархия интерфейса
 <img src="https://image.ibb.co/i0n2kx/image.png">
-<img src="https://ibb.co/fYBjyH">
